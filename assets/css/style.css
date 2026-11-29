@@ -3063,3 +3063,95 @@ table.specs-table tbody th:first-child {
         white-space: normal !important;
     }
 }
+
+/* ==========================================================================
+   BANNER DE COOKIES DISCRETO (LGPD)
+   ========================================================================== */
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #12101a;
+    border-top: 1px solid var(--border-color, #2a2536);
+    padding: 10px 0; /* Mais compacto */
+    z-index: 9999;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.4);
+    display: none; /* Começa oculto até o JS verificar */
+}
+
+.cookie-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: nowrap; /* Mantém na mesma linha em telas maiores */
+}
+
+.cookie-banner p {
+    color: var(--text-muted, #94a3b8);
+    font-size: 0.8rem; /* Texto mais discreto e menor */
+    margin: 0;
+    line-height: 1.4;
+    flex: 1;
+}
+
+.cookie-banner a {
+    color: #f3e5ab;
+    text-decoration: underline;
+}
+
+.cookie-buttons {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.btn-accept {
+    background: var(--btn-gradient, #e6b04e);
+    color: #1C1410;
+    border: none;
+    padding: 6px 14px; /* Botões menores */
+    border-radius: 15px;
+    font-weight: 700;
+    font-size: 0.78rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-accept:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.btn-reject {
+    background-color: transparent;
+    color: var(--text-muted, #94a3b8);
+    border: 1px solid #444;
+    padding: 6px 14px; /* Botões menores */
+    border-radius: 15px;
+    font-size: 0.78rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-reject:hover {
+    border-color: #f3e5ab;
+    color: #ffffff;
+}
+
+/* Responsivo para telemóveis */
+@media (max-width: 768px) {
+    .cookie-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    .cookie-buttons {
+        width: 100%;
+        justify-content: center;
+    }
+}
