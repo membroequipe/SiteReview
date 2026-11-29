@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: post
 title: Indicações Rápidas e Achados da Comunidade
 permalink: /indicacoes/
 robots: noindex, follow
