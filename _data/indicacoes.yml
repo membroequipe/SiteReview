@@ -6,3 +6,25 @@ jogo-hss-bosch:
     amazon: ""
     mercadolivre: "https://meli.la/2VjT9De"
     shopee: "https://s.shopee.com.br/7fbm2vYGCc"
+
+
+
+jogo-mad3pontas-bosch:
+  nome: "Jogo 7 Brocas 3 pontas Bosch para madeira "
+  descricao: "Jogo com 7 brocas 3 pontas de alta qualidade Bosch para madeira com 3mm, 4mm, 5mm, 6mm, 7mm, 8mm e 10mm"
+  imagem: "/assets/images/indicacoes/madeira-bosch.webp"
+  links:
+    amazon: ""
+    mercadolivre: "https://meli.la/1oUpout"
+    shopee: "https://s.shopee.com.br/5fqhrov6pP"
+
+
+
+cyl5-robust-bosch:
+  nome: "Jogo De Brocas Bosch Robust Line Cyl-5"
+  descricao: "Brocas profissionais de alto desempenho para concreto, granito, pedras e alvenaria. Possuem ponta centralizadora, metal duro de alta resistência"
+  imagem: "/assets/images/indicacoes/cyl5-bosch.webp"
+  links:
+    amazon: ""
+    mercadolivre: "https://meli.la/1DYHwtF"
+    shopee: ""
