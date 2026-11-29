@@ -8,19 +8,29 @@ robots: noindex, follow
 
 ---
 
-<div id="jogo-hss-bosch" class="indicacao-item" markdown="1">
+<div id="jogo-mad3pontas-bosch" class="indicacao-item" markdown="1">
 
 ## Brocas 3 pontas Bosch para madeira 
 
-As brocas para madeira possuem geometrias desenvolvidas para facilitar o corte das fibras.
+{% include indicacao-card.html id="jogo-mad3pontas-bosch" %}
 
-Os principais modelos incluem:
-- Brocas de três pontas: indicadas para furos precisos.
-- Brocas helicoidais: utilizadas em diferentes trabalhos de carpintaria.
-- Brocas chatas: adequadas para furos de maior diâmetro.
-- Brocas Forstner: utilizadas em furos largos e fundos, com acabamento mais controlado.
-É importante escolher o modelo conforme a espessura e o tipo de madeira.
+
+</div>
+
+
+<div id="jogo-hss-bosch" class="indicacao-item" markdown="1">
+
+## Brocas para metal retificadas, indicadas para trabalhos que exigem precisão. 
 
 {% include indicacao-card.html id="jogo-hss-bosch" %}
+
+</div>
+
+
+<div id="cyl5-robust-bosch" class="indicacao-item" markdown="1">
+
+## Brocas para concreto e alvenaria. 
+
+{% include indicacao-card.html id="cyl5-robust-bosch" %}
 
 </div>
