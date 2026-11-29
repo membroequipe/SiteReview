@@ -1,0 +1,45 @@
+{% assign item = site.data.indicacoes[include.id] %}
+
+{% if item %}
+<div class="product-card-affiliate indicacao-card-custom">
+  <div class="product-card-body">
+
+    <div class="product-card-img">
+      {% if item.imagem and item.imagem != "" %}
+      <img
+        src="{{ item.imagem | relative_url }}"
+        alt="{{ item.nome | escape }}"
+        width="140"
+        height="140"
+        loading="lazy">
+      {% endif %}
+    </div>
+
+    <div class="product-card-info">
+      <p class="product-card-title">{{ item.nome | escape }}</p>
+      <p class="product-card-subtitle">{{ item.descricao | escape }}</p>
+
+      {% assign links = item.links %}
+      {% assign amazon_url = links.amazon | default: "" | strip %}
+      {% assign ml_url = links.mercadolivre | default: "" | strip %}
+      {% assign shopee_url = links.shopee | default: "" | strip %}
+
+      {% if amazon_url != "" or ml_url != "" or shopee_url != "" %}
+      <div class="product-card-buttons">
+        {% if amazon_url != "" %}
+        <a href="{{ amazon_url | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer" class="btn-store btn-amazon-green">Ver na Amazon</a>
+        {% endif %}
+        {% if ml_url != "" %}
+        <a href="{{ ml_url | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer" class="btn-store btn-ml-yellow">Ver no Mercado Livre</a>
+        {% endif %}
+        {% if shopee_url != "" %}
+        <a href="{{ shopee_url | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer" class="btn-store btn-shopee-red">Ver na Shopee</a>
+        {% endif %}
+      </div>
+      {% endif %}
+
+    </div>
+
+  </div>
+</div>
+{% endif %}
