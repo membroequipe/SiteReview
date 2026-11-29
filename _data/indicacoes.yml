@@ -1,17 +1,8 @@
-mandril-bosch:
-  nome: "Mandril de Aperto Rápido 1/2 (13mm)"
-  descricao: "Substituição direta para furadeiras com eixo 1/2-20 UNF. Ideal para troca rápida sem chave."
-  imagem: "/assets/images/indicacoes/mandril-bosch.jpg"
+jogo-hss-bosch:
+  nome: "Jogo Com 25 Brocas Hss De 1 Á 13mm Probox Bosch"
+  descricao: "broca para metal de aço rápido HSS-PointTeQ proporciona alta velocidade de perfuração devido ao desenho da sua ponta com tecnologia Bosch"
+  imagem: "/assets/images/indicacoes/hss-bosch.webp"
   links:
-    amazon: "https://amzn.to/seu-link-real"
-    mercadolivre: "https://mercadolivre.com/seu-link-real"
-    shopee: ""
-
-jogo-brocas-sds:
-  nome: "Jogo de Brocas SDS-Plus para Concreto"
-  descricao: "Ponta de vídea reforçada com dupla espiral para furação rápida em vigas."
-  imagem: "/assets/images/indicacoes/brocas.jpg"
-  links:
-    amazon: "https://amzn.to/seu-link-real"
-    mercadolivre: ""
-    shopee: "https://s.shopee.com/seu-link-real"
+    amazon: ""
+    mercadolivre: "https://meli.la/2VjT9De"
+    shopee: "https://s.shopee.com.br/7fbm2vYGCc"
