@@ -1,0 +1,29 @@
+---
+layout: default
+---
+
+<article class="post-container" aria-labelledby="page-title">
+
+  <!-- ======================================
+       CABEÇALHO
+       ====================================== -->
+  <header class="post-header">
+    <h1 class="post-title" id="page-title">
+      {{ page.title | escape }}
+    </h1>
+
+    {% if page.subtitle %}
+      <p class="page-subtitle" style="color: #475569; margin-top: 0.5rem; font-size: 1.05rem;">
+        {{ page.subtitle | escape }}
+      </p>
+    {% endif %}
+  </header>
+
+  <!-- ======================================
+       CONTEÚDO (CARDS DE PRODUTOS)
+       ====================================== -->
+  <div class="post-content" id="post-content">
+    {{ content }}
+  </div>
+
+</article>
