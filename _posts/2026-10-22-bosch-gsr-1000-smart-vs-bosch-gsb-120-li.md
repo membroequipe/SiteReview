@@ -153,7 +153,3 @@ Em resumo: escolha a GSR 1000 Smart para parafusamentos e perfurações leves, c
 As referências abaixo foram selecionadas para permitir a conferência das especificações sem direcionar o leitor a páginas comerciais dos produtos.
 
 - [Catálogo Bosch Professional Brasil 2026 (PDF)](https://www.bosch-professional.com/br/media/country_content/specials/catalogo/catalogo_de_produtos_bosch-_web-compactado.pdf) — consulte as páginas 88 e 90 para os dados dos modelos comparados.
-- [Central oficial de manuais Bosch Professional Brasil](https://www.bosch-professional.com/br/pt/servicos/downloads/manuais-de-produtos/index.html) — pesquise pelos modelos GSR 1000 Smart e GSB 120-LI para localizar os respectivos manuais.
-- [Central oficial de catálogos Bosch Professional Brasil](https://www.bosch-professional.com/br/pt/servicos/downloads/catalogos/) — acesso a materiais técnicos e catálogos publicados pela fabricante.
-
-As fontes técnicas servem para conferir dados e características dos equipamentos. Para consultar preços e disponibilidade, utilize os cards de compra apresentados ao longo deste artigo. 
