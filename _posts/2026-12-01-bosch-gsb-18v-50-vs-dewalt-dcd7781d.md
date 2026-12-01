@@ -157,7 +157,6 @@ Não existe uma vencedora universal. Se você já possui baterias Bosch, a GSB 1
 
 ## Fontes técnicas consultadas
 
-- [Bosch Professional Brasil — ficha técnica da GSB 18V-50](https://www.bosch-professional.com/br/pt/products/gsb-18v-50-06019H51E5)
 - [Manual de instruções Bosch GSB 18V-50 (PDF)](https://www.bosch-professional.com/binary/manualsmedia/o304338v21_160992A4YP_201905.pdf)
 - [Catálogo DeWalt Brasil 2025/2026 (PDF)](https://sulmodulos.com.br/wp-content/uploads/2025/07/Distribuidor-DEWALT-2025-Linha-Completa.pdf)
 
