@@ -177,9 +177,4 @@ Em resumo: escolha a Bosch GSR 1000 Smart se o foco for parafusar móveis e trab
 ## Fontes técnicas consultadas
 
 - [Bosch Professional Brasil — catálogo de ferramentas 2026 (PDF)](https://www.bosch-professional.com/br/media/country_content/specials/catalogo/catalogo_de_produtos_bosch-_web-compactado.pdf) — seção 12V System, página 86.
-- [Bosch Professional Brasil — ficha técnica e downloads da GSR 1000](https://www.bosch-professional.com/br/pt/products/gsr-1000-06019F40E3).
-- [WAP — ficha oficial da BPF 12K3, código FW008649](https://parceiros.wap.ind.br/parafusadeira-e-furadeira-a-bateria-wap-bpf-12k3-li-ion/p).
-- [WAP — ficha oficial da BPF 12K3 Black, código FW009424](https://loja.wap.ind.br/parafusadeira-e-furadeira-a-bateria-li-ion-wap-bpf-12k3-black/p).
 - [WAP — manual de instruções da BPF 12K3 FW008649 (PDF)](https://mais.conteudo.wap.ind.br/wap/produtos/ferramenta/furar_e_parafusar/furadeira_parafusadeira_12v_bpf_12k3_fw008649/arquivos/manual/manual_furadeira_parafusadeira_12v_bpf_12k3.pdf).
-
-As referências acima são destinadas à verificação técnica. Para consultar preços e comprar, utilize os cards comerciais e os links de afiliados apresentados no artigo.
