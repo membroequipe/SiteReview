@@ -39,8 +39,8 @@
 /guias/qual-a-melhor-parafusadeira/ /guias/qual-a-melhor-furadeira/ 301
 
 # NOVEMBRO - BOSCH, DEWALT, MAKITA, VONDER E WAP
-/2026-11-03-review-bosch-gbh-18v-21/ /furadeiras/reviews/review-bosch-gbh-18v-21/ 301
-/2026-11-03-review-bosch-gbh-2-21/ /furadeiras/reviews/review-bosch-gbh-2-21/ 301
+/2026-11-03-review-bosch-gbh-18v-21/ /marteletes/reviews/review-bosch-gbh-18v-21/ 301
+/2026-11-03-review-bosch-gbh-2-21/ /marteletes/reviews/review-bosch-gbh-2-21/ 301
 /2026-11-03-review-bosch-gsb-13-re-750w/ /furadeiras/reviews/review-bosch-gsb-13-re-750w/ 301
 /2026-11-03-review-bosch-gsb-18v-21/ /furadeiras/reviews/review-bosch-gsb-18v-21/ 301
 /2026-11-03-review-bosch-gsr-12v-15-fc/ /furadeiras/reviews/review-bosch-gsr-12v-15-fc/ 301
@@ -49,7 +49,7 @@
 /2026-11-03-review-makita-df332d/ /furadeiras/reviews/review-makita-df332d/ 301
 /2026-11-03-review-makita-hp2050/ /furadeiras/reviews/review-makita-hp2050/ 301
 /2026-11-03-review-makita-hp332dwye/ /furadeiras/reviews/review-makita-hp332dwye/ 301
-/2026-11-03-review-vonder-pfv-012/ /furadeiras/reviews/review-vonder-pfv-012/ 301
+/2026-11-03-review-vonder-pfv-012/ /parafusadeiras/reviews/review-vonder-pfv-012/ 301
 /2026-11-03-review-wap-bpf-12k3/ /furadeiras/reviews/review-wap-bpf-12k3/ 301
 /2026-11-03-review-wap-wf-12k4-2/ /furadeiras/reviews/review-wap-wf-12k4-2/ 301
 
@@ -68,4 +68,8 @@
 /reviews/bosch-gsr-1000-smart /parafusadeiras/reviews/review-bosch-gsr-1000-smart/ 301
 /as-3-melhores-parafusadeiras-para-montagem-de-moveis-e-mdf/ /melhores-parafusadeiras-para-montagem-de-moveis-e-mdf/ 301
 
+# CORREÇÃO DE CATEGORIA
 /furadeiras/reviews/review-bosch-gsr-1000-smart/ /parafusadeiras/reviews/review-bosch-gsr-1000-smart/ 301
+/furadeiras/reviews/review-bosch-gbh-18v-21/ /marteletes/reviews/review-bosch-gbh-18v-21/ 301
+/furadeiras/reviews/review-bosch-gbh-2-21/ /marteletes/reviews/review-bosch-gbh-2-21/ 301
+/furadeiras/reviews/review-vonder-pfv-012/ /parafusadeiras/reviews/review-vonder-pfv-012/ 301
