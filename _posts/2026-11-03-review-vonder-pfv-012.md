@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Vonder PFV 012 é boa? Review e ficha técnica (12V)"
+title: "Parafusadeira Vonder PFV 012 é Boa? Review e Ficha Técnica"
 marca: vonder
 modelo: "Vonder PFV 012"
-description: "Vonder PFV 012 vale a pena? Veja análise da ficha técnica oficial, 18 posições de torque, bateria 12V de 1,3 Ah, diferença para a PFV 012I e se atende montagem de móveis."
+description: "A Vonder PFV 012 12V vale a pena? Analisamos torque, bateria de 1,3 Ah, velocidade única, diferença para a PFV 012I e se é boa para montar móveis em 2026."
 slug: "review-vonder-pfv-012"
 categories: [parafusadeiras, reviews]
 produto_id: vonder_pfv_012
 image: "/assets/images/posts/vonder_pfv012i_12v.webp"
 image_alt: "Parafusadeira e furadeira a bateria Vonder PFV 012 12V"
 date: 2026-11-03
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-04
 author: "Equipe de Análises"
 
 avaliacao:
