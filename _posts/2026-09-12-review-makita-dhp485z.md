@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Makita DHP485Z é boa? Review da furadeira e parafusadeira 18V"
+title: "Makita DHP485Z é Boa? Review da Furadeira 18V LXT (Versão Z)"
 modelo: "Makita DHP485Z"
 marca: makita
-description: "Makita DHP485Z vale a pena? Conheça o motor brushless, torque de 60 Nm, função impacto, mandril de 13 mm e o que vem na versão Z."
+description: "A Makita DHP485Z 18V vale a pena? Analisamos motor brushless, torque de 60 Nm, impacto, se compensa comprar sem bateria e prós e contras em 2026."
 slug: "review-makita-dhp485z"
 categories: [furadeiras, reviews]
 produto_id: makita_xph14z_dhp485
 image: "/assets/images/posts/makita-dhp485z.webp"
 image_alt: "Furadeira e parafusadeira de impacto Makita DHP485Z 18V LXT brushless"
 date: 2026-11-04
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-04
 author: "Equipe de Análises"
 
 avaliacao:
