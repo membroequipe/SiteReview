@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Bosch GSR 1000 Smart vs GSB 120-LI: qual escolher?"
-description: "Bosch GSR 1000 Smart ou GSB 120-LI? Compare torque, velocidade, impacto, bateria e capacidade de perfuração para escolher a ferramenta certa."
+title: "Bosch GSR 1000 Smart vs GSB 120-LI: Qual Comprar em 2026?"
+description: "Comparamos torque, bateria, impacto e preço da Bosch GSR 1000 Smart contra a GSB 120-LI. Veja qual vale mais a pena para o seu tipo de uso!"
 slug: "bosch-gsr-1000-smart-vs-bosch-gsb-120-li"
 marca: bosch
 category: comparativos
@@ -9,7 +9,7 @@ categories: [comparativos]
 image: "/assets/images/posts/bosch-gsr-1000-smart-vs-bosch-gsb-120-li.webp"
 image_alt: "Bosch GSR 1000 Smart e Bosch GSB 120-LI em comparativo"
 date: 2026-10-22
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-04
 author: "Equipe de Análises"
 ---
 
