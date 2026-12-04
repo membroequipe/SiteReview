@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "O que Significam os Códigos dos Modelos de Ferramentas? Entenda as Referências"
-description: "Entenda como Bosch, Makita, DeWalt, Stanley, WAP, Vonder, Black+Decker e Wesco identificam modelos, funções (com ou sem impacto), versões avulsas e kits completos."
+title: "O Que Significam os Códigos das Furadeiras? (GSR, GSB, DHP, Z)"
+description: "Não compre o kit errado! Aprenda a decifrar as siglas e códigos de modelos da Bosch, Makita, DeWalt e Stanley (bateria, maleta, impacto e voltagem)."
 slug: "como-identificar-modelos-e-codigos-de-ferramentas"
 image: "/assets/images/posts/codigos-de-ferramentas.webp"
 image_alt: "Imagem com uma furadeira e mostrando vários códigos de modelos"
 categories: [guias]
 date: 2026-11-14
 author: "Equipe de Análises"
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-04
 ---
 
 Ao pesquisar uma furadeira, parafusadeira ou martelete, é comum encontrar produtos com nomes quase idênticos, mas com diferenças cruciais na referência comercial. Uma simples letra ou sufixo pode separar uma ferramenta com função impacto de um modelo sem impacto, ou indicar se o pacote inclui duas baterias e maleta ou apenas o corpo avulso da máquina.
