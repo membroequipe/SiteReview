@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "DeWalt DCD7781D2 é boa? Análise e ficha técnica"
+title: "DeWalt DCD7781D2 Vale a Pena em 2026? Review Sincero (20V)"
 marca: dewalt
 modelo: "DeWalt DCD7781D2"
-description: "DeWalt DCD7781D2 é boa? Veja análise dos 65 Nm, motor brushless, mandril metálico de 13 mm, impacto, kit com duas baterias 20V MAX e limites de uso."
+description: "Análise técnica da DeWalt DCD7781D2 Brushless de 65Nm: aguenta trabalho pesado e concreto? Veja prós, contras e onde encontrar o melhor preço."
 slug: "review-dewalt-dcd7781d2-vale-a-pena-2026"
 categories: [furadeiras, reviews]
 produto_id: dewalt_dcd7781d2
 image: "/assets/images/posts/dewalt-dcd7781d2.webp"
 image_alt: "Furadeira e parafusadeira de impacto DeWalt DCD7781D2 20V MAX"
 date: 2026-10-24
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-04
 author: "Equipe de Análises"
 
 avaliacao:
