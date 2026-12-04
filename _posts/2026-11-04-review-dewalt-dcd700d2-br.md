@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "DeWalt DCD700 é boa? Análise e ficha técnica"
+title: "DeWalt DCD700 12V é Boa? Review Completo e Ficha Técnica"
 marca: dewalt
 modelo: "DeWalt DCD700"
-description: "DeWalt DCD700 vale a pena? Veja análise do torque de 24 Nm, mandril de 10 mm, duas velocidades mecânicas, aplicações em madeira e metal e cuidados antes de comprar."
+description: "A DeWalt DCD700 12V vale a pena? Analisamos o torque de 24 Nm, mandril de 10 mm, bateria, se fura concreto e para quem este modelo é ideal em 2026."
 slug: "review-dewalt-dcd700d2-br"
 categories: [furadeiras, reviews]
 produto_id: dewalt_dcd700d2_br
 image: "/assets/images/posts/dewalt-dcd700d2-br.webp"
 image_alt: "Furadeira e parafusadeira DeWalt DCD700 12V MAX sem impacto"
 date: 2026-11-04
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-04
 author: "Equipe de Análises"
 
 avaliacao:
