@@ -149,7 +149,7 @@ A **Vonder PFV 012** faz sentido quando encontrada por um valor competitivo fren
 
 ## Dicas rápidas para não danificar móveis de MDF
 
-* **Comece no torque baixo:** ajuste o anel de embreagem entre as posições 3 e 6 ao parafusar dobradiças e corrediças, aumentando apenas se o parafuso parar antes de encostar.
+* **Comece no torque baixo:** selecione uma posição baixa da embreagem e faça um teste em uma sobra do mesmo material. Aumente gradualmente até o parafuso ficar firme, sem afundar ou danificar o MDF.
 * **Use a ponteira (bit) exata:** a maioria dos parafusos de móveis utiliza ponteira **PH2** (Phillips nº 2). Usar uma ponteira menor faz a ponta patinar e destrói a cabeça do parafuso.
 * **Desligue o impacto em madeira e metal:** caso escolha a WF 12K4.2, certifique-se de que o seletor esteja no símbolo de parafuso (embreagem) ou broca simples ao trabalhar em móveis.
 
