@@ -474,11 +474,11 @@ Vale ter atenção para não confundir a **DHP485** com a **Makita XPH14Z** (mod
 
 ### Montagem de móveis, MDF e instalação de ferragens
 
-Para apertar parafusos em MDF e MDP, priorize **controle de torque, gatilho progressivo e ergonomia**. O excesso de força pode espanar o parafuso ou estufar a chapa. Uma 12V compacta costuma ser mais confortável do que uma furadeira pesada de 18V, especialmente dentro de armários e gavetas. Veja também nosso [guia de parafusadeiras para montagem de móveis e MDF]({{ '/guias/melhores-parafusadeiras-para-montagem-de-moveis-e-mdf/' | relative_url }}).
+Para apertar parafusos em MDF e MDP, priorize **controle de torque, gatilho progressivo e ergonomia**. O excesso de força pode espanar o parafuso ou estufar a chapa. Uma 12V compacta costuma ser mais confortável do que uma furadeira pesada de 18V, especialmente dentro de armários e gavetas. Veja também nosso [guia de parafusadeiras para montagem de móveis e MDF]({{ '/melhores-parafusadeiras-para-montagem-de-moveis-e-mdf/' | relative_url }}).
 
 ### Instalação de prateleiras, suportes e acessórios
 
-Identifique primeiro o material da parede. Em alvenaria de tijolo ou bloco, a função impacto auxilia a perfuração; em drywall, o tipo de bucha específica e a capacidade de carga são decisivos. Antes de perfurar, verifique a presença de cabos elétricos e tubulações. Para tarefas variadas, consulte também nosso [guia de ferramentas para reparos em casa]({{ '/guias/ferramentas-para-reparos-em-casa/' | relative_url }}).
+Identifique primeiro o material da parede. Em alvenaria de tijolo ou bloco, a função impacto auxilia a perfuração; em drywall, o tipo de bucha específica e a capacidade de carga são decisivos. Antes de perfurar, verifique a presença de cabos elétricos e tubulações. Para tarefas variadas, consulte também nosso [guia de ferramentas para reparos em casa]({{ '/ferramentas-para-reparos-em-casa/' | relative_url }}).
 
 ### Perfuração de madeira e metal
 
