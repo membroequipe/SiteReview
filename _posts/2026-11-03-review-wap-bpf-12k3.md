@@ -10,7 +10,7 @@ produto_id: wap_bpf_12k3
 image: "/assets/images/posts/wap-bpf-12k3.webp"
 image_alt: "Parafusadeira e furadeira a bateria WAP BPF 12K3 12V"
 date: 2026-11-03
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-05
 author: "Equipe de Análises"
 
 avaliacao:
@@ -68,7 +68,7 @@ Com **17 Nm de torque** e rotação única de até **740 rpm**, ela trabalha com
 
 ## Bateria, Carregamento e Manutenção
 
-A bateria de **12V (1,3 Ah ou 1,5 Ah, conforme a edição)** atende com tranquilidade a montagem de um móvel residencial (como cômoda, estante ou rack) ou uma sequência de pequenos reparos domésticos. Em projetos extensos, programe intervalos para recarga ou considere um modelo com duas baterias no kit.
+A bateria de **12V (1,5 Ah nas fichas atuais, com registros antigos de 1,3 Ah)** pode ser suficiente para montagens e pequenos reparos domésticos. A autonomia real varia conforme o material, o tamanho dos parafusos e a intensidade de uso. Em projetos extensos, programe intervalos para recarga.
 
 Para preservar a vida útil do conjunto, utilize exclusivamente o carregador bivolt fornecido pelo fabricante, evite armazenar a ferramenta em locais úmidos ou sob sol direto e limpe periodicamente a poeira de MDF das saídas de ventilação.
 
@@ -95,8 +95,8 @@ Para ajudar na decisão dentro da faixa residencial de 12V, comparamos a WAP BPF
       </tr>
       <tr>
         <td><strong>WAP WF 12K4.2</strong></td>
-        <td>2 velocidades (0–400 / 0–1.400 rpm) / 30 Nm</td>
-        <td><strong>Sim</strong> (21.000 ipm)</td>
+        <td>2 velocidades (0–350 / 0–1.400 rpm) / 30 Nm</td>
+        <td><strong>Sim</strong> (22.000 ipm)</td>
         <td>Móveis + furos ocasionais em paredes de tijolo</td>
       </tr>
       <tr>
@@ -115,7 +115,7 @@ Para ajudar na decisão dentro da faixa residencial de 12V, comparamos a WAP BPF
 ## Como usar a parafusadeira sem danificar MDF
 
 * **Escolha a ponta (bit) exata:** utilize ponteiras **PH2** ou **PZ2** novas e bem encaixadas para evitar que escapem, espanem o parafuso ou risquem o revestimento.
-* **Comece no torque baixo:** ajuste o anel seletor entre as posições 3 e 6 e faça um teste em uma sobra de painel antes de montar a peça final.
+* **Comece no torque baixo:** selecione uma posição baixa da embreagem e faça um teste em uma sobra do mesmo material. Aumente gradualmente até o parafuso ficar firme, sem afundar ou danificar o MDF.
 * **Faça pré-furo próximo às bordas:** um furo-guia fino evita rachaduras e estufamento nas extremidades das chapas de MDF.
 * **Mantenha o alinhamento:** segure a ferramenta perpendicular ao painel e solte o gatilho assim que a cabeça do parafuso encostar.
 
@@ -131,7 +131,7 @@ Sim, para montagem doméstica e ocasional de móveis modulados, armários e prat
 
 ### Qual a diferença entre os códigos FW008649 e FW009424 da WAP BPF 12K3?
 
-A principal diferença está na revisão do kit e na capacidade da bateria: o código **FW008649** corresponde à edição com bateria de **1,3 Ah**, enquanto o código **FW009424** (e edições mais recentes) traz bateria de **1,5 Ah**. Confira sempre a etiqueta e a descrição do anúncio.
+A capacidade da bateria pode variar conforme a versão comercial. Catálogos antigos do **FW008649** indicavam **1,3 Ah**, enquanto as páginas oficiais atuais dos códigos **FW009424** e **FW008649** informam **1,5 Ah**. Antes da compra, confira a capacidade indicada na ficha técnica do anúncio.
 
 ### A WAP BPF 12K3 acompanha bateria e carregador?
 
