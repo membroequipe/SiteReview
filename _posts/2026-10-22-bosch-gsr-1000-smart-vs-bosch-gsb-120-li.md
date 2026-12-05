@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Bosch GSR 1000 Smart vs GSB 120-LI: Qual Comprar em 2026?"
-description: "Comparamos torque, bateria, impacto e preço da Bosch GSR 1000 Smart contra a GSB 120-LI. Veja qual vale mais a pena para o seu tipo de uso!"
+description: "Comparamos torque, bateria e impacto da Bosch GSR 1000 Smart contra a GSB 120-LI. Veja qual vale mais a pena para o seu tipo de uso!"
 slug: "bosch-gsr-1000-smart-vs-bosch-gsb-120-li"
 marca: bosch
 category: comparativos
@@ -25,6 +25,8 @@ A comparação considera o catálogo Bosch Professional Brasil 2026 e os manuais
 
 Os números de autonomia divulgados pela Bosch são resultados obtidos em condições específicas de teste. Eles servem como referência comparativa, mas não garantem a mesma quantidade de furos ou parafusamentos em todos os materiais, acessórios e condições de trabalho.
 
+{% include produto-card.html id="bosch_gsr_1000_smart" %}
+
 ## Bosch GSR 1000 Smart: análise individual
 
 A Bosch GSR 1000 Smart é uma furadeira/parafusadeira compacta indicada para parafusamentos e perfurações leves. Seu tamanho reduzido facilita o trabalho em gavetas, armários e outros espaços apertados. A Bosch destaca o uso em madeira e MDF, além de aplicações domésticas e de montagem.
@@ -39,8 +41,6 @@ Há uma diferença de nomenclatura entre os materiais oficiais: o catálogo bras
 * **Limitações:** torque de até 15 Nm, apenas uma velocidade mecânica de 0 a 700 rpm e bateria integrada, que não pode ser substituída rapidamente por outra durante o trabalho. A interface de ferramenta é de 1/4" (6 mm), portanto é importante conferir a compatibilidade da haste do acessório antes da compra.
 
 A Bosch informa, em seu teste de autonomia, até 300 furos em MDF com broca de 3 mm ou até 250 parafusamentos em MDF com parafusos de 4,5 × 35 mm. Esses resultados foram obtidos com a bateria integrada de 1,5 Ah e não devem ser interpretados como garantia para qualquer aplicação.
-
-{% include produto-card.html id="bosch_gsr_1000_smart" %}
 
 > **Leia também:** [Review da Bosch GSR 1000 Smart]({{ '/parafusadeiras/reviews/review-bosch-gsr-1000-smart/' | relative_url }})
 
