@@ -36,11 +36,11 @@ A **Vonder PFV 012** é uma parafusadeira e furadeira a bateria de **12V** sem i
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -144,7 +144,9 @@ Sim. As **18 posições de embreagem** permitem dosar o aperto com precisão par
 
 A autonomia varia conforme o tamanho dos parafusos e a dureza do material, mas a bateria de **12V e 1,3 Ah** dá conta de montar móveis residenciais comuns (como cômodas, racks e armários) com folga. Para jornadas longas sem pausas, vale prever um intervalo para recarga.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Vonder PFV 012 vale a pena** como parafusadeira e furadeira residencial de entrada para quem quer praticidade na montagem de móveis e pequenos reparos em madeira ou metal fino sem gastar muito. Os **18 níveis de torque**, o **mandril de 10 mm** e a **luz LED** entregam exatamente o necessário para tarefas domésticas ocasionais.
 
