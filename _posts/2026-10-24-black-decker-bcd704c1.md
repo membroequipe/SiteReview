@@ -38,11 +38,12 @@ A **Black+Decker BCD704C1-BR** é uma furadeira e parafusadeira de impacto 20V M
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -148,7 +149,9 @@ O mandril de **10 mm (3/8")** aceita brocas com haste de até 10 mm de diâmetro
 
 Para reparos pontuais em casa e montagem de móveis, a bateria inclusa no kit costuma ser suficiente. Se você pretende realizar reformas maiores, perfurações contínuas em alvenaria ou não quer parar o serviço para esperar a recarga, adquirir uma bateria adicional PowerConnect de 2,0 Ah ou 4,0 Ah aumenta bastante a autonomia.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Black+Decker BCD704C1-BR** é uma boa escolha de entrada na categoria 20V para quem deseja resolver tudo em casa com uma única ferramenta: montar móveis, apertar parafusos com controle de torque, furar madeira e metal e realizar furos ocasionais em paredes de alvenaria.
 
