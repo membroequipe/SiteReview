@@ -43,6 +43,8 @@ A **DeWalt DCF887** é uma parafusadeira de impacto profissional da linha **20V 
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
@@ -164,7 +166,9 @@ Não. O sufixo **B-B3** identifica a versão avulsa (*Bare Tool*), sem bateria, 
 
 Apenas com muita cautela no **Modo 1 (Precision Drive)**. Como não possui embreagem mecânica de desligamento, o impacto pode espanar ou rachar chapas finas de MDF se o gatilho for pressionado em excesso — para montagem fina de móveis, uma furadeira/parafusadeira de 12V com embreagem é mais segura.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **DeWalt DCF887 vale muito a pena** para carpinteiros, montadores de estruturas, instaladores e profissionais de manutenção que buscam uma parafusadeira de impacto **20V MAX XR** compacta (**135 mm**), forte (**205 Nm**) e versátil graças às **3 velocidades com modo Precision Drive**.
 
