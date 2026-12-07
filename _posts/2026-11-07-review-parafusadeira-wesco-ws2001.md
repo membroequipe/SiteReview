@@ -42,13 +42,13 @@ A **Wesco WS2001** é uma parafusadeira elétrica compacta de **3,6V** da linha 
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
 **Observação sobre o kit e acessórios:** a apresentação comercial inclui suporte magnético de 60 mm, cabo USB-C e um conjunto de 24 a 25 pontas (incluindo um bit PH2 de 50 mm). Note que a expressão *"bit de impacto"* presente na descrição de algumas pontas identifica apenas o tipo de acessório — a **Wesco WS2001 não é uma parafusadeira de impacto**.
-
-{% include produto-card.html %}
 
 ## Para que serve a Wesco WS2001?
 
@@ -144,7 +144,9 @@ Não. A bateria de íons de lítio de **3,6V e 1,5 Ah** é integrada ao corpo e 
 
 Apenas furos leves ocasionais em materiais macios utilizando brocas com haste hexagonal de 1/4". Por **não possuir mandril convencional** e girar a apenas 300 rpm, ela não substitui uma furadeira.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Wesco WS2001 vale a pena** como uma parafusadeira doméstica leve (**~280 g**), econômica e prática para manter na gaveta de casa, montar móveis prontos e resolver pequenos reparos do dia a dia com recarga **USB-C** e kit de pontas incluso.
 
