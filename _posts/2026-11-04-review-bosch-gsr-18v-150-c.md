@@ -38,11 +38,11 @@ A **Bosch GSR 18V-150 C Professional** é uma furadeira e parafusadeira de forç
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -174,7 +174,10 @@ Ela funciona com qualquer bateria da linha **Bosch Professional 18V**, mas a Bos
 
 Não. Para reparos residenciais e montagem de móveis, seu peso (2,1 kg sem bateria) e seu preço são excessivos — uma ferramenta compacta de 12V como a [Bosch GSR 12V-15]({{ '/furadeiras/reviews/review-bosch-gsr-12v-15/' | relative_url }}) atende muito melhor.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+
+## Recomendação de Compra
 
 A **Bosch GSR 18V-150 C Professional vale muito a pena** para profissionais de carpintaria pesada, montagem industrial, serralheria e instalações exigentes que precisam de **torque extremo (150 Nm)**, motor **BITURBO Brushless**, **mandril metálico de 13 mm** e proteções eletrônicas avançadas como **KickBack Control** e **Electronic Angle Detection**.
 
