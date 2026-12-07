@@ -44,11 +44,12 @@ O detalhe mais importante na compra é a letra Z: esta apresentação é vendida
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção, motor e ergonomia
 
@@ -161,7 +162,9 @@ Ambas são furadeiras e parafusadeiras de impacto 18V LXT brushless com mandril 
 
 Ela utiliza baterias da plataforma 18V LXT. Antes de utilizar uma bateria que você já possui, confira a compatibilidade com o modelo.
 
-## Veredito: a Makita DHP485Z vale a pena?
+{% include produto-card.html %}
+
+## A Makita DHP485Z vale a pena?
 
 Sim. A Makita DHP485Z é uma escolha consistente para quem procura uma furadeira e parafusadeira de impacto 18V com motor brushless, torque máximo de até **60 Nm** e boa versatilidade para montagem, manutenção e perfuração leve em alvenaria.
 
