@@ -36,11 +36,12 @@ A **Black+Decker LD12S-BR** é uma furadeira e parafusadeira 12V sem impacto pro
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -120,7 +121,9 @@ Para móveis de porte pequeno a médio (como cômodas, estantes ou painéis), um
 ### Posso usar baterias removíveis de 2,0 Ah ou 4,0 Ah da linha Black+Decker 12V neste modelo?
 Não. Diferente da linha PowerConnect 20V MAX, a **LD12S** possui bateria interna integrada e não aceita baterias deslizantes externas.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Black+Decker LD12S-BR** é uma opção simples e acessível para quem precisa de uma furadeira e parafusadeira sem fio voltada exclusivamente a montagem de móveis, instalação de prateleiras em madeira e pequenos reparos domésticos. A presença de mandril de aperto rápido de 10 mm, LED, indicador de carga e um kit inicial de acessórios facilita o uso imediato em casa.
 
