@@ -37,11 +37,12 @@ A **Makita DHP484** é uma furadeira e parafusadeira de impacto profissional da 
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -164,7 +165,9 @@ Sim. Ela possui **função impacto mecânico** (até 30.000 ipm) e capacidade no
 
 Ambas pertencem à plataforma 18V LXT e possuem motor *brushless* e impacto, mas a **DHP484** é uma categoria acima: entrega maior torque (**65 Nm** contra 60 Nm), maior rotação (**2.000 rpm** contra 1.900 rpm) e construção mecânica mais robusta.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Makita DHP484 vale muito a pena** para instaladores, marceneiros, eletricistas e profissionais de manutenção que buscam uma furadeira e parafusadeira de impacto **18V LXT** ágil, bem construída e durável, com **motor BL brushless**, **engrenagens metálicas**, **65 Nm de torque** e **mandril de 13 mm**.
 
