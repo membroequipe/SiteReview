@@ -188,6 +188,147 @@ wap_k21_id01_id02:
     valor: 6 meses, conforme condições oficiais da WAP
   - nome: Destaque Principal
     valor: Duas versões da furadeira de impacto K21 21V com 45 Nm, mandril de 10 mm e bateria removível de 2,0 Ah
+
+wap_k21_id01:
+  nome: WAP K21 ID01 (21V)
+  descricao: 'Parafusadeira e furadeira de impacto WAP K21 ID01, com bateria de 21V e 2,0 Ah, torque máximo de 45 Nm, mandril de aperto rápido de 10 mm e duas velocidades. Possui acabamento cinza e amarelo.'
+  imagem: /assets/images/posts/wap-k21-id01-id02-20v.png
+  links:
+    amazon: ''
+    mercadolivre: ''
+    shopee: ''
+  especificacoes:
+  - nome: Modelo
+    valor: WAP K21 ID01
+  - nome: Código WAP
+    valor: FW009461
+  - nome: Categoria
+    valor: Furadeira e parafusadeira de impacto a bateria
+  - nome: Linha
+    valor: WAP K21
+  - nome: Tensão da Bateria
+    valor: 21 V
+  - nome: Tipo de Bateria
+    valor: Íons de lítio (Li-Ion)
+  - nome: Capacidade da Bateria
+    valor: 2,0 Ah (2.000 mAh)
+  - nome: Motor
+    valor: Universal RS550 com escovas
+  - nome: Torque Máximo
+    valor: 45 Nm
+  - nome: Mandril
+    valor: 10 mm (3/8 polegada), de aperto rápido
+  - nome: Material do Mandril
+    valor: Plástico
+  - nome: Ajustes de Torque
+    valor: 20 + 1 + 1
+  - nome: Velocidades Mecânicas
+    valor: 2 velocidades
+  - nome: Rotação / RPM
+    valor: 0–350 rpm / 0–1.400 rpm
+  - nome: Controle de Velocidade
+    valor: Eletrônico
+  - nome: Funções
+    valor: Parafusar, perfurar e perfurar com impacto
+  - nome: Capacidade de Perfuração
+    valor: 'Madeira: 20 mm | Aço: 6 mm | Concreto: 13 mm'
+  - nome: Peso Líquido
+    valor: 1,1 kg
+  - nome: Dimensões
+    valor: 21 x 7,5 x 23,3 cm (C x L x A)
+  - nome: Cor
+    valor: Cinza e amarelo
+  - nome: Iluminação
+    valor: LED indicador
+  - nome: Indicador de Carga
+    valor: Sim
+  - nome: Sistema de Reversão
+    valor: Sim
+  - nome: Bateria Compatível
+    valor: WAP K21 BT02, 21 V e 2,0 Ah
+  - nome: Carregador
+    valor: 0,4 A
+  - nome: Tempo de Carregamento
+    valor: Até 5 horas
+  - nome: Acessórios
+    valor: 1 bateria de 2,0 Ah, carregador de 0,4 A, maleta e clipe para cinto
+  - nome: Garantia da Ferramenta
+    valor: 12 meses
+  - nome: Garantia da Bateria
+    valor: 6 meses
+  - nome: Destaque Principal
+    valor: Furadeira de impacto K21 com 45 Nm, bateria de 2,0 Ah e acabamento cinza e amarelo
+
+wap_k21_id02:
+  nome: WAP K21 ID02 (21V)
+  descricao: 'Parafusadeira e furadeira de impacto WAP K21 ID02, com bateria de 21V e 2,0 Ah, torque máximo de 45 Nm, mandril de aperto rápido de 10 mm e duas velocidades. Possui acabamento amarelo e preto.'
+  imagem: /assets/images/posts/wap-k21-id01-id02-20v.png
+  links:
+    amazon: ''
+    mercadolivre: ''
+    shopee: ''
+  especificacoes:
+  - nome: Modelo
+    valor: WAP K21 ID02
+  - nome: Código WAP
+    valor: FW009488
+  - nome: Categoria
+    valor: Furadeira e parafusadeira de impacto a bateria
+  - nome: Linha
+    valor: WAP K21
+  - nome: Tensão da Bateria
+    valor: 21 V
+  - nome: Tipo de Bateria
+    valor: Íons de lítio (Li-Ion)
+  - nome: Capacidade da Bateria
+    valor: 2,0 Ah (2.000 mAh)
+  - nome: Motor
+    valor: Universal RS550 com escovas
+  - nome: Torque Máximo
+    valor: 45 Nm
+  - nome: Mandril
+    valor: 10 mm (3/8 polegada), de aperto rápido
+  - nome: Material do Mandril
+    valor: Plástico
+  - nome: Ajustes de Torque
+    valor: 20 + 1 + 1
+  - nome: Velocidades Mecânicas
+    valor: 2 velocidades
+  - nome: Rotação / RPM
+    valor: 0–350 rpm / 0–1.400 rpm
+  - nome: Controle de Velocidade
+    valor: Eletrônico
+  - nome: Funções
+    valor: Parafusar, perfurar e perfurar com impacto
+  - nome: Capacidade de Perfuração
+    valor: 'Madeira: 20 mm | Aço: 6 mm | Concreto: 13 mm'
+  - nome: Peso Líquido
+    valor: 1,1 kg
+  - nome: Dimensões
+    valor: 21 x 7,5 x 23,3 cm (C x L x A)
+  - nome: Cor
+    valor: Amarelo e preto
+  - nome: Iluminação
+    valor: LED indicador
+  - nome: Indicador de Carga
+    valor: Sim
+  - nome: Sistema de Reversão
+    valor: Sim
+  - nome: Bateria Compatível
+    valor: WAP K21 BT02, 21 V e 2,0 Ah
+  - nome: Carregador
+    valor: 0,4 A
+  - nome: Tempo de Carregamento
+    valor: Até 5 horas
+  - nome: Acessórios
+    valor: 1 bateria de 2,0 Ah, carregador de 0,4 A, maleta e clipe para cinto
+  - nome: Garantia da Ferramenta
+    valor: 12 meses
+  - nome: Garantia da Bateria
+    valor: 6 meses
+  - nome: Destaque Principal
+    valor: Furadeira de impacto K21 com 45 Nm, bateria de 2,0 Ah e acabamento amarelo e preto
+
 wap_bpfi_12k4_wf_12k4_2:
   nome: WAP BPFI 12K4 vs. WF 12K4.2
   descricao: 'Descubra qual WAP 12V combina com seu trabalho: BPFI 12K4 e WF 12K4.2 oferecem impacto, torque de 30 Nm, mandril de 10 mm e duas velocidades. Os kits oficiais consultados incluem bateria de 1,5 Ah e carregador bivolt.'
