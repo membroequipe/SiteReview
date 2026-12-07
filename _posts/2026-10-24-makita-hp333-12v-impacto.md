@@ -37,11 +37,12 @@ A **Makita HP333 12V CXT** é uma furadeira e parafusadeira de impacto compacta 
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -148,7 +149,9 @@ Sim. O mandril de aperto rápido de 10 mm prende bits sextavados de 1/4 de poleg
 ### A HP333 substitui uma parafusadeira de impacto Makita TD110D para parafusos longos?
 Não exatamente, pois são ferramentas de propostas diferentes. A **HP333** é uma furadeira e parafusadeira com mandril convencional e impacto axial para furar parede. Já a **TD110D** é uma parafusadeira de impacto (*impact driver*) com encaixe sextavado de 1/4" e golpes rotacionais, muito mais rápida e forte para apertar parafusos longos em madeira maciça sem torcer o punho, porém sem mandril para brocas cilíndricas comuns.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Makita HP333 12V CXT** é uma excelente escolha na categoria compacta de 12V para quem precisa reunir parafusamento controlado, perfuração em madeira e metal e furos ocasionais em alvenaria em uma única ferramenta leve.
 
