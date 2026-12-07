@@ -36,11 +36,12 @@ A **DeWalt DCD700** é uma furadeira e parafusadeira compacta da linha **12V MAX
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -149,7 +150,9 @@ Como a DeWalt Brasil distribui oficialmente a DCD700 em combos (como o **DCK201C
 
 Sim. O tamanho compacto, o gatilho de velocidade variável, a primeira marcha de 0–400 rpm e as **15 posições de torque** oferecem bom controle para montar móveis em MDF sem danificar as chapas.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **DeWalt DCD700 é uma boa opção** para quem procura uma furadeira e parafusadeira compacta de **12V MAX** para montagem de móveis, instalação de ferragens e manutenção doméstica leve. Seus **24 Nm de torque**, duas velocidades mecânicas e mandril de 10 mm entregam praticidade em espaços reduzidos.
 
