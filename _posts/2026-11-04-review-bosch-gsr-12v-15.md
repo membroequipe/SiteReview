@@ -36,11 +36,11 @@ A **Bosch GSR 12V-15 Professional** é uma furadeira e parafusadeira compacta de
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -177,7 +177,10 @@ Não. Os cabeçotes FlexiClick encaixam exclusivamente na interface frontal da v
 
 Sim, desde que pertençam à mesma plataforma **Bosch Professional 12V** (como a parafusadeira de impacto GDR 12V-105, a multicortadora GOP 12V-28 ou a própria GSR 12V-15 FC).
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+
+## Recomendação de Compra
 
 A **Bosch GSR 12V-15 Professional vale muito a pena** para marceneiros, montadores de móveis e entusiastas que procuram uma furadeira e parafusadeira **12V** leve, compacta, confiável e precisa sem pagar o valor extra do kit modular FlexiClick. A combinação de **30 Nm de torque rígido**, **duas velocidades mecânicas**, **20 posições de embreagem** e peso abaixo de **1 kg** atende com folga montagem de móveis e manutenção leve.
 
