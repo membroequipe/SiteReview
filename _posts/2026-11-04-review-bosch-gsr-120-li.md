@@ -36,11 +36,12 @@ A **Bosch GSR 120-LI Professional** é a porta de entrada da linha azul de **12V
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -136,7 +137,9 @@ Não. Ela aceita apenas baterias originais da plataforma **Bosch Professional 12
 
 Na configuração de referência **06019G80E1**, o pacote inclui a ferramenta, **1 bateria GBA 12V de 2,0 Ah**, **carregador bivolt GAL 12V-20**, manual e maleta plástica. Confira sempre o código exato no anúncio antes de finalizar a compra.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Bosch GSR 120-LI Professional vale muito a pena** para quem busca uma furadeira e parafusadeira **12V** leve, durável e com ótimo custo-benefício para montagem de móveis em MDF, instalação de ferragens e manutenção doméstica. A combinação de **30 Nm de torque rígido**, **duas velocidades mecânicas**, **20 posições de embreagem** e proteção eletrônica de bateria **ECP** entrega confiabilidade profissional a um preço acessível.
 
