@@ -44,8 +44,11 @@ A **Bosch GTB 185-LI Professional** é uma parafusadeira a bateria de **18V** de
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
+  
 </div>
 
 **Atenção aos valores de torque:** algumas fichas técnicas da Bosch apresentam **32 Nm** como torque máximo em condição dura e **5,2 Nm** em materiais macios. Para uma parafusadeira especializada em drywall, o valor de **5,2 Nm em materiais macios** é a referência prática relevante para assentar parafusos sem rasgar o cartão da placa de gesso.
@@ -181,7 +184,9 @@ Depende do código: a versão **06019K70E1** vem sem bateria e carregador, enqua
 
 Sim. Ela é totalmente compatível com o **alimentador de parafusos em fita Bosch GMA 55** (vendido separadamente).
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Bosch GTB 185-LI Professional vale muito a pena** para instaladores de drywall, gesseiros e empresas de construção a seco que buscam velocidade (**4.500 rpm**), leveza (**0,95 kg sem bateria**), **batente de profundidade reversível** e autonomia superior com a tecnologia **PowerSAVE**.
 
