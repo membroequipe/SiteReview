@@ -37,11 +37,11 @@ A **Bosch GSB 18V-50 é uma furadeira e parafusadeira de impacto 18V com motor b
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -144,7 +144,9 @@ Depende do código comercial escolhido. A variante **06019H51E2** é fornecida a
 
 Sim. A GSB 18V-50 faz parte da plataforma **Bosch Professional 18V** e funciona normalmente tanto com as baterias GBA 18V tradicionais quanto com toda a linha de baterias ProCORE18V.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Bosch GSB 18V-50 vale a pena** para quem busca uma furadeira e parafusadeira de impacto 18V confiável, com motor brushless, mandril metálico de 13 mm e boa reserva de força para montagem, instalações e manutenção predial.
 
