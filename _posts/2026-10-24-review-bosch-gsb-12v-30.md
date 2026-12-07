@@ -36,11 +36,11 @@ A **Bosch GSB 12V-30 é uma furadeira e parafusadeira de impacto compacta com mo
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -152,7 +152,9 @@ Por pertencer à linha azul **Bosch Professional**, o modelo conta com garantia 
 ### A iluminação LED é suficiente para trabalhar em locais escuros?
 A GSB 12V-30 conta com luz LED integrada (*PowerLight*) direcionada ao ponto de perfuração, o que ajuda bastante dentro de armários, nichos e quadros elétricos. Para ambientes totalmente sem iluminação externa, recomenda-se usar uma lanterna auxiliar de ambiente.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+##  Recomendação de Compra
 
 A **Bosch GSB 12V-30** é uma das furadeiras e parafusadeiras compactas de 12V mais equilibradas do mercado profissional. A combinação de motor brushless, torque de 30/18 Nm, mandril metálico de 10 mm, corpo ultracompacto de 169 mm e função impacto para alvenaria leve entrega durabilidade e agilidade no dia a dia.
 
