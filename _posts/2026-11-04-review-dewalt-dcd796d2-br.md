@@ -37,11 +37,13 @@ A **DeWalt DCD796D2-BR** é uma furadeira e parafusadeira de impacto profissiona
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -175,7 +177,9 @@ Ela possui **função impacto mecânico** (até 34.000 ipm), atendendo muito bem
 
 Ambas são furadeiras/parafusadeiras de impacto 20V MAX *brushless*, mas a **DCD796** pertence à linha superior **XR**, trazendo **mandril metálico de 13 mm**, maior torque (**70 Nm** contra 65 Nm), maior rotação (**2.000 rpm** contra 1.750 rpm) e LED com ajuste de intensidade.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **DeWalt DCD796D2-BR vale muito a pena** para instaladores, marceneiros, eletricistas e profissionais de manutenção que buscam uma furadeira e parafusadeira de impacto **20V MAX** durável, potente (**70 Nm**), equipada com **motor XR brushless**, **mandril metálico de 13 mm** e kit completo com **duas baterias de 2,0 Ah, carregador e maleta**.
 
