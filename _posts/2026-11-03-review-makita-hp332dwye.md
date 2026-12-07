@@ -36,11 +36,12 @@ A **Makita HP332DWYE** é uma furadeira e parafusadeira de impacto compacta da p
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -166,7 +167,9 @@ Sim, para furos residenciais ocasionais de até **8 mm** em tijolo, bloco cerâm
 
 Não. As plataformas **12V Max CXT** e **18V LXT** possuem encaixes e tensões distintos e não são intercambiáveis entre si.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Makita HP332DWYE vale muito a pena** para montadores de móveis planejados, marceneiros e instaladores que desejam uma furadeira e parafusadeira de impacto ultracompacta (168 mm), leve (~1,1 kg) e durável com **motor BL brushless** e **duas baterias 12V CXT de 1,5 Ah** na maleta.
 
