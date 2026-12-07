@@ -37,11 +37,12 @@ A **DeWalt DCD7781D2-BR** é uma furadeira e parafusadeira **de impacto** a bate
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -130,6 +131,8 @@ Na faixa de furadeiras e parafusadeiras de impacto brushless de 18V/20V MAX, val
 
 Para explorar outras categorias e faixas de preço, consulte nosso [guia das melhores furadeiras e parafusadeiras]({{ '/guias/qual-a-melhor-furadeira/' | relative_url }}) e os demais [reviews de furadeiras]({{ '/furadeiras/' | relative_url }}).
 
+{% include produto-card.html %}
+
 ## Perguntas Frequentes
 
 ### A DeWalt DCD7781D2-BR tem impacto?
@@ -154,4 +157,23 @@ Sim. Ela é compatível com todas as baterias da plataforma **DeWalt 20V MAX**, 
 
 ### Qual é a garantia da DeWalt DCD7781D2-BR?
 
-A DeWalt Brasil oferece **garantia limitada de 3 anos**,
+A DeWalt Brasil oferece **garantia limitada de 3 anos**. Consulte o anúncio para confirmar.
+
+{% include produto-card.html %}
+
+## Recomendação de Compra
+
+A **DeWalt DCD7781D2-BR vale a pena para quem procura uma furadeira e parafusadeira de impacto 20V MAX com motor brushless e kit completo.**
+
+Seu torque máximo declarado de **65 Nm de torque máximo**, 22 posições de ajuste, duas velocidades mecânicas e mandril metálico de 13 mm formam um conjunto versátil para trabalhos em madeira, metal e perfurações ocasionais em alvenaria.
+
+O kit acompanha duas baterias de 2,0 Ah, carregador bivolt e maleta, oferecendo uma configuração completa para profissionais de instalação, manutenção e usuários que utilizam a ferramenta com frequência.
+
+Para perfurações pesadas e repetitivas em concreto armado, entretanto, um martelete SDS-Plus continua sendo a ferramenta mais adequada.
+
+Antes de comprar, confira a composição do kit e a garantia aplicável ao produto.
+
+
+## Fontes oficiais
+
+- Dados técnicos consultados no catálogo oficial e manual do fabricante.
