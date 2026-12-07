@@ -44,11 +44,11 @@ A **Bosch GO 3 Professional** é uma parafusadeira compacta de **3,6V** em forma
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -144,7 +144,9 @@ Não. A bateria de íons de lítio de **2,0 Ah** é integrada ao corpo da ferram
 
 A **Bosch GO 3** (código brasileiro **06019H22E0**) evoluiu em relação à GO 2 ao incorporar **carregamento moderno via USB-C**, **anel de LED frontal integrado**, **trava mecânica para bits** no encaixe de 1/4" e embreagem mecânica redesenhada com **7 posições** mais precisas.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+##  Recomendação de Compra
 
 A **Bosch GO 3 Professional vale muito a pena** para quem procura uma parafusadeira ultracompacta de **3,6V** (320 g) para montagem de móveis pré-furados, manutenção elétrica/eletrônica e reparos domésticos rápidos. O controle fino da embreagem (a partir de **0,1 Nm**), o duplo acionamento, o anel de LED e a recarga **USB-C** tornam o uso diário extremamente prático.
 
