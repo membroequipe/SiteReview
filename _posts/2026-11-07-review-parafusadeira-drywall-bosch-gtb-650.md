@@ -43,6 +43,8 @@ A **Bosch GTB 650 Professional** é uma parafusadeira elétrica com fio desenvol
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
@@ -154,7 +156,9 @@ Não. O kit padrão inclui a parafusadeira, **maleta plástica e 1 bit PH2**; o 
 
 Não. Por não ter mandril nem embreagem regulável de torque, ela não é adequada para montar móveis em MDF ou reparos gerais. Para uso doméstico e marcenaria, consulte nosso [guia da primeira parafusadeira]({{ '/guias/primeira-parafusadeira-qual-comprar-guia-iniciantes/' | relative_url }}).
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Bosch GTB 650 Professional vale muito a pena** para instaladores de drywall, gesseiros e empresas de construção a seco que trabalham em obras com rede **220V** e buscam velocidade (**5.000 rpm**), motor durável de **650 W**, **batente de profundidade reversível** e compatibilidade com o alimentador automático **GMA 55** por um investimento inicial menor que os modelos a bateria.
 
