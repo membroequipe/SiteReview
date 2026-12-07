@@ -36,11 +36,12 @@ A **Makita DF333DWYE** é uma furadeira e parafusadeira compacta da plataforma *
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -146,7 +147,9 @@ Não. Ela utiliza **motor convencional de dois polos com escovas de carvão**. O
 
 Não. As plataformas **12V Max CXT** e **18V LXT** possuem encaixes e tensões distintas e não são intercambiáveis entre si.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Makita DF333DWYE vale muito a pena** para montadores de móveis, instaladores e entusiastas que procuram uma furadeira e parafusadeira **12V Max CXT** leve (~1,1 kg), precisa e pronta para trabalhar sem pausas graças ao kit brasileiro com **duas baterias de 1,5 Ah, carregador rápido e maleta**.
 
