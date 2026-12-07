@@ -36,11 +36,11 @@ A **WAP BPF 12K3** é uma parafusadeira e furadeira a bateria de **12V** sem imp
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -141,7 +141,9 @@ Sim, os kits oficiais acompanham bateria de íons de lítio 12V, carregador bivo
 
 Sim, desde que suas tarefas se concentrem em montagem de móveis e pequenos reparos em madeira ou metal fino. Se a diferença de preço para a **WAP WF 12K4.2** (que tem 30 Nm, duas velocidades e impacto) estiver pequena no dia da compra, a WF 12K4.2 entrega um conjunto bem mais completo.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **WAP BPF 12K3 vale a pena** como parafusadeira e furadeira de entrada para quem quer montar móveis em casa e resolver reparos simples com baixo investimento e facilidade de manuseio. As **18 posições de torque**, o **mandril de aperto rápido de 10 mm** e o peso leve (~1,1 kg) cumprem bem a proposta residencial.
 
