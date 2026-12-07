@@ -43,13 +43,14 @@ A **Makita TD110D** é uma parafusadeira de impacto compacta da plataforma **12V
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
 **Nota sobre capacidades:** os limites indicados no manual (parafusos de máquina M4–M8, padrão M5–M12, alta resistência M5–M10 e rosca grossa para madeira de 22 a 90 mm) são referências nominais do fabricante — em madeiras densas ou parafusos muito longos, faça sempre pré-furo.
 
-{% include produto-card.html %}
 
 ## Como a Makita TD110D funciona e o que ela faz
 
@@ -176,7 +177,9 @@ Não. A TD110D pertence exclusivamente à plataforma **Makita 12V Max CXT**, inc
 
 Não é a mais indicada. Como não possui embreagem mecânica nem seletor de potência reduzida, o impacto pode afundar ou espanar chapas finas de MDF se o gatilho for pressionado em excesso — para móveis, prefira a [Makita DF333DWYE]({{ '/furadeiras/reviews/review-makita-df333dwye/' | relative_url }}).
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Makita TD110D vale muito a pena** para instaladores, carpinteiros e usuários da plataforma **12V Max CXT** que precisam de uma parafusadeira de impacto leve (**~1,0 kg**), curta (**153 mm**) e forte (**110 Nm**) para apertar parafusos longos em madeira e fixações metálicas médias sem esforço no punho.
 
