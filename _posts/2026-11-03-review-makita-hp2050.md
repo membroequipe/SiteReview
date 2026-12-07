@@ -35,11 +35,12 @@ A **Makita HP2050** (comercializada na versão brasileira **HP2050H**) é uma fu
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -147,7 +148,9 @@ Não. A HP2050 possui **mandril convencional de 13 mm (1/2")**, compatível com 
 
 Não. O limitador de torque da HP2050 é uma embreagem mecânica de segurança projetada para desacoplar o giro caso a broca trave no material, não oferecendo regulagem fina de aperto para parafusos em móveis de MDF.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Makita HP2050 vale muito a pena** para quem precisa de uma furadeira de impacto com fio durável, potente (720 W) e com excelente controle mecânico graças às **duas velocidades** e ao **mandril de 13 mm**. As capacidades declaradas de até **40 mm em madeira**, **13 mm em aço** e **20 mm em concreto** tornam o modelo extremamente versátil para oficinas, serralheria leve e instalações gerais.
 
