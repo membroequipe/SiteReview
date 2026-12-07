@@ -35,11 +35,12 @@ A **Bosch GSR 1000 Smart** é uma parafusadeira compacta desenvolvida para monta
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -95,7 +96,9 @@ Não. A bateria de íons de lítio de 1,5 Ah é integrada ao corpo da ferramenta
 ### A Bosch GSR 1000 Smart tem Bluetooth?
 Não. Apesar do nome *Smart*, a documentação oficial da Bosch não indica conectividade Bluetooth, aplicativo, rastreamento ou bloqueio remoto.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Bosch GSR 1000 Smart** é uma escolha acertada e prática para quem precisa principalmente parafusar móveis, MDF e realizar pequenas instalações domésticas. A combinação de torque máximo de 15 Nm, peso de 0,9 kg, comprimento reduzido de 145 mm e recarga rápida de cerca de 1 hora entrega agilidade para tarefas cotidianas.
 
