@@ -140,8 +140,6 @@ A GSB 120-LI pertence ao sistema Bosch Professional 12V. O catálogo da fabrican
 
 Confira o código exato da variante, a presença de bateria e carregador, a quantidade e a capacidade das baterias e os acessórios incluídos. No catálogo Bosch 2026, a GSB 120-LI aparece com códigos diferentes para kits com uma ou duas baterias e para a versão sem bateria e carregador. A GSR 1000 Smart tem bateria integrada e acompanha carregador bivolt nas versões listadas no catálogo.
 
-## Veredito final
-
 A **Bosch GSR 1000 Smart** é uma escolha coerente para quem prioriza tamanho compacto, simplicidade e tarefas leves de montagem e manutenção em madeira e MDF. Sua bateria integrada reduz a praticidade em trabalhos longos, mas atende a quem usa a ferramenta por períodos curtos e não precisa perfurar alvenaria.
 
 A **Bosch GSB 120-LI** é mais versátil. O torque de 30 Nm, as duas velocidades, o mandril de 10 mm, a bateria removível e a função de impacto ampliam o número de aplicações possíveis. Ela é a opção mais completa entre as duas para uso residencial diversificado, desde que os limites de perfuração sejam respeitados.
@@ -152,4 +150,4 @@ Em resumo: escolha a GSR 1000 Smart para parafusamentos e perfurações leves, c
 
 As referências abaixo foram selecionadas para permitir a conferência das especificações sem direcionar o leitor a páginas comerciais dos produtos.
 
-- [Catálogo Bosch Professional Brasil 2026 (PDF)](https://www.bosch-professional.com/br/media/country_content/specials/catalogo/catalogo_de_produtos_bosch-_web-compactado.pdf) — consulte as páginas 88 e 90 para os dados dos modelos comparados.
+- [Catálogo Bosch Professional Brasil 2026 (PDF)](https://www.bosch-professional.com/br/media/country_content/specials/catalogo/catalogo_de_produtos_bosch-_web-compactado.pdf)
