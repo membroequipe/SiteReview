@@ -36,11 +36,11 @@ O **Bosch GBH 2-21 Professional** é um martelete perfurador e rompedor com fio 
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -150,7 +150,9 @@ Ele possui o modo **cinzelamento (rompedor leve)**, indicado para remover azulej
 
 Sim. Para perfurar concreto e alvenaria no modo impacto, utilize exclusivamente brocas com **encaixe SDS-Plus**. Para usar brocas cilíndricas comuns em madeira ou metal (sem impacto), é necessário utilizar um mandril adaptador SDS-Plus.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 O **Bosch GBH 2-21 Professional vale muito a pena** para quem precisa furar concreto e alvenaria com frequência e busca a eficiência de um martelete eletropneumático SDS-Plus sem pagar o valor de um modelo a bateria. A combinação de **720 W**, **2,0 J de energia de impacto**, **3 modos de operação** e peso contido de **2,3 kg** faz dele uma das ferramentas mais equilibradas da linha profissional da Bosch.
 
