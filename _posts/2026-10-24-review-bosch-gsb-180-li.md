@@ -38,11 +38,11 @@ A **Bosch GSB 180-LI é uma furadeira e parafusadeira de impacto 18V com motor d
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e recursos
 
@@ -168,7 +168,9 @@ Não. Ela utiliza mandril convencional de aperto rápido de **1,5 a 13 mm (1/2")
 
 Depende do código comercial escolhido. Existem tanto kits completos com uma ou duas baterias, carregador bivolt e maleta quanto versões avulsas fornecidas apenas com o corpo da ferramenta. Confira a lista de itens no anúncio antes da compra.
 
-## Veredito: a Bosch GSB 180-LI é uma boa compra?
+{% include produto-card.html %}
+
+## A Bosch GSB 180-LI é uma boa compra?
 
 A **Bosch GSB 180-LI pode ser uma boa compra para montagem, manutenção e perfurações ocasionais**, especialmente quando aparece em promoções competitivas ou como ferramenta complementar para quem já tem baterias Bosch Professional 18V. A combinação de torque rígido de 54 Nm, mandril de 13 mm, duas velocidades mecânicas e função impacto continua atendendo bem tarefas residenciais e profissionais leves.
 
