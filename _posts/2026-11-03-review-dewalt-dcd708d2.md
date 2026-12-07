@@ -35,11 +35,12 @@ A **DeWalt DCD708D2** (código nacional **DCD708D2-BR**) é uma furadeira e para
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -142,7 +143,9 @@ Sim. Na configuração oficial brasileira **DCD708D2-BR**, o pacote inclui a fer
 
 Na prática, **20V MAX e 18V representam a mesma classe de tensão**: 18V é a tensão nominal em operação contínua, enquanto 20V MAX indica a tensão de pico inicial da bateria totalmente carregada (padrão de nomenclatura adotado pela DeWalt).
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **DeWalt DCD708D2 vale muito a pena** para montadores de móveis planejados, marceneiros, instaladores e entusiastas que procuram uma furadeira e parafusadeira ultracompacta, potente e durável com **motor brushless** e **mandril metálico de 13 mm** para trabalhar em madeira, MDF e metal. O kit brasileiro **DCD708D2-BR** com duas baterias de 2,0 Ah e carregador entrega um conjunto pronto para jornadas intensas sem pausas.
 
