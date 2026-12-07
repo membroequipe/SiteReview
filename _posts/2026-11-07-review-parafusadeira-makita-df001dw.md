@@ -42,13 +42,13 @@ A **Makita DF001DW** é uma parafusadeira elétrica compacta de **3,6V** com **c
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
 **Atenção à especificação de torque:** a página brasileira da Makita informa **9 Nm** como torque máximo de referência, enquanto os manuais técnicos internacionais da DF001DW detalham **4,0 Nm de aperto em junta rígida**, **3,0 Nm em junta flexível** e **6,0 Nm de torque de bloqueio**. Na prática, considere os valores de **3 a 4 Nm** como a faixa real de trabalho contínuo para fixações leves.
-
-{% include produto-card.html %}
 
 ## O que diferencia a Makita DF001DW?
 
@@ -142,7 +142,9 @@ Não. A bateria de íons de lítio de **3,6V** é integrada ao corpo da ferramen
 
 A apresentação oficial brasileira inclui uma **maleta plástica com 81 acessórios** (bits variados, soquetes e extensor magnético), além do carregador bivolt e cabo USB.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Makita DF001DW vale a pena** para quem procura uma parafusadeira doméstica leve (**360 g**), prática e articulada para montagem de móveis prontos, eletrônica e pequenos reparos, já vindo pronta para o uso com **estojo de 81 peças**.
 
