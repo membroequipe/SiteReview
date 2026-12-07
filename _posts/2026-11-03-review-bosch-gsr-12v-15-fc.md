@@ -36,11 +36,12 @@ A **Bosch GSR 12V-15 FC Professional** é uma furadeira e parafusadeira compacta
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -143,7 +144,9 @@ Não. Trata-se de uma furadeira e parafusadeira rotativa **sem função impacto*
 
 Nem todos os anúncios incluem o pacote completo. No Brasil, o código comercial completo **06019F60E0** acompanha os quatro adaptadores (mandril, angular, excêntrico e porta-bits), uma bateria 12V de 1,5 Ah, carregador bivolt e maleta. Sempre confira a descrição exata do código antes de comprar.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Bosch GSR 12V-15 FC Professional vale muito a pena** para montadores de móveis planejados, marceneiros e instaladores que enfrentam diariamente parafusos em cantos fechados, gavetas e bordas internas de armários. A leveza de **0,6 kg (sem bateria)**, os **20+1 ajustes de torque** e a versatilidade dos cabeçotes **FlexiClick** entregam produtividade e acabamento difíceis de igualar na categoria 12V.
 
