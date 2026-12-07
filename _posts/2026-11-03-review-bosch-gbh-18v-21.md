@@ -36,11 +36,12 @@ O **Bosch GBH 18V-21 Professional** é um martelete perfurador e rompedor a bate
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -149,7 +150,9 @@ Depende do código comercial anunciado. A Bosch comercializa tanto a versão **a
 
 Sim. Ele conta com modo dedicado para **cinzelamento leve** (com ajuste de ângulo *Vario-Lock*), indicado para remover azulejos, reboco solto e abrir pequenos canais em alvenaria, sem substituir um rompedor pesado em demolições extensas.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 O **Bosch GBH 18V-21 Professional vale muito a pena** para profissionais de instalação e manutenção que precisam perfurar concreto e alvenaria resistente com agilidade e total independência de tomadas. A combinação de **motor brushless**, **2,0 J de energia de impacto**, **encaixe SDS-Plus** e **3 modos de trabalho** entrega excelente produtividade dentro do ecossistema Bosch Professional 18V.
 
