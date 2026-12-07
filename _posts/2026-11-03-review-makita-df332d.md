@@ -36,11 +36,11 @@ A **Makita DF332D** é uma furadeira e parafusadeira compacta da plataforma **12
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -140,7 +140,9 @@ Sim. O corpo curto de **154 mm**, o peso leve (1,0 a 1,2 kg com bateria), as dua
 
 Depende do sufixo comercial escolhido. A versão **DF332DZ** vem apenas com o corpo da ferramenta (sem bateria e sem carregador), enquanto o kit **DF332DWYE** inclui duas baterias 12V de 1,5 Ah, carregador bivolt e maleta. Confira sempre a descrição do anúncio antes da compra.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Makita DF332D vale muito a pena** para montadores de móveis planejados, marceneiros e instaladores que buscam uma furadeira e parafusadeira **12V MAX CXT** compacta, leve e equipada com **motor BL brushless**. Seu corpo curto de **154 mm**, os **35 Nm de torque** e as **20 posições de embreagem** entregam precisão e durabilidade em trabalhos diários com MDF, madeira e metais leves.
 
