@@ -37,11 +37,12 @@ A **Bosch GSB 18V-55 Professional** é uma furadeira e parafusadeira de impacto 
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -168,7 +169,10 @@ Sim. Ela traz **mandril metálico de aperto rápido de 13 mm (1/2")**, mais resi
 
 Tecnicamente, são ferramentas muito próximas — a GSB 18V-55 oferece 5 Nm extras em junta rígida (55 Nm contra 50 Nm da GSB 18V-50). Na prática, para quem compra no Brasil, a [Bosch GSB 18V-50]({{ '/furadeiras/reviews/review-bosch-gsb-18v-50/' | relative_url }}) costuma ser a escolha mais segura e fácil de encontrar com nota fiscal, assistência e garantia oficial nacional.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+
+## Recomendação de Compra
 
 A **Bosch GSB 18V-55 Professional** é uma excelente furadeira e parafusadeira de impacto de 18V, reunindo **motor brushless**, **mandril metálico de 13 mm**, **55 Nm de torque** e duas velocidades mecânicas em um corpo bem equilibrado para instaladores, marceneiros e profissionais de manutenção. Nossa nota editorial é **8,8/10**.
 
