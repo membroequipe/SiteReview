@@ -36,11 +36,11 @@ A **DeWalt DCD777** é uma furadeira e parafusadeira a bateria da plataforma **2
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
-
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -145,7 +145,9 @@ Sim. Utilizando a **primeira velocidade (0–500 rpm)**, regulagem baixa nas **1
 
 Depende do código comercial escolhido. A versão **DCD777D1** acompanha uma bateria 20V MAX de 2,0 Ah, carregador bivolt e bolsa, enquanto versões avulsas trazem apenas o corpo da ferramenta. Sempre confirme os itens inclusos no anúncio.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **DeWalt DCD777 vale a pena** para quem busca uma furadeira e parafusadeira **20V MAX Brushless** robusta, confiável e versátil para alternar entre montagem de móveis, perfurações em madeira e trabalhos em metal — especialmente se você já utiliza ou pretende expandir ferramentas na plataforma **DeWalt 20V MAX**.
 
