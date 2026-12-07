@@ -195,8 +195,8 @@ wap_k21_id01:
   imagem: /assets/images/posts/wap-k21-id01-id02-20v.png
   links:
     amazon: ''
-    mercadolivre: ''
-    shopee: ''
+    mercadolivre: "https://meli.la/24uH1w3"
+    shopee: "https://s.shopee.com.br/4VexULzgKg"
   especificacoes:
   - nome: Modelo
     valor: WAP K21 ID01
@@ -265,8 +265,8 @@ wap_k21_id02:
   imagem: /assets/images/posts/wap-k21-id01-id02-20v.png
   links:
     amazon: ''
-    mercadolivre: ''
-    shopee: ''
+    mercadolivre: "https://meli.la/32nEJxg"
+    shopee: "https://s.shopee.com.br/1CY7uQ8bq"
   especificacoes:
   - nome: Modelo
     valor: WAP K21 ID02
@@ -998,8 +998,8 @@ bosch_gsr_1000_smart:
   imagem: /assets/images/posts/parafusadeira-bosch-gsr-1000-smart.png
   links:
     amazon: ''
-    mercadolivre: https://meli.la/1dKpL1V
-    shopee: https://s.shopee.com.br/1BkZT5lUC
+    mercadolivre: "https://meli.la/1dKpL1V"
+    shopee: "https://s.shopee.com.br/1BkZT5lUC"
   especificacoes:
   - nome: Categoria
     valor: Parafusadeira compacta com porta-bits; não possui mandril convencional
@@ -1059,8 +1059,8 @@ makita_td110d:
   imagem: /assets/images/posts/makita-td110d.png
   links:
     amazon: ''
-    mercadolivre: https://meli.la/2M6FELt
-    shopee: ''
+    mercadolivre: "https://meli.la/2M6FELt"
+    shopee: "https://s.shopee.com.br/3VmQIl1pV1"
   especificacoes:
   - nome: Marca
     valor: Makita
@@ -1149,8 +1149,8 @@ bosch_gsr_12v_15_fc:
   imagem: /assets/images/posts/bosch-gsr-12v-15-fc.png
   links:
     amazon: ''
-    mercadolivre: https://meli.la/2uonSte
-    shopee: https://s.shopee.com.br/2gCVkbKkuI
+    mercadolivre: "https://meli.la/2uonSte"
+    shopee: "https://s.shopee.com.br/2gCVkbKkuI"
   especificacoes:
   - nome: Categoria
     valor: Furadeira e parafusadeira a bateria
@@ -1212,7 +1212,7 @@ makita_df332d:
   imagem: /assets/images/posts/makita-df332d.png
   links:
     amazon: ''
-    mercadolivre: https://meli.la/1bUXCdg
+    mercadolivre: "https://meli.la/1bUXCdg"
     shopee: ''
   especificacoes:
   - nome: Categoria
@@ -1275,8 +1275,8 @@ bosch_gbh_18v_21:
   imagem: /assets/images/posts/bosch-gbh-18v-21.png
   links:
     amazon: ''
-    mercadolivre: https://meli.la/2xtDARb
-    shopee: https://s.shopee.com.br/80E26yCIfM
+    mercadolivre: "https://meli.la/2xtDARb"
+    shopee: "https://s.shopee.com.br/80E26yCIfM"
   especificacoes:
   - nome: Categoria
     valor: Martelete perfurador SDS-Plus a bateria
@@ -1322,8 +1322,8 @@ bosch_gsb_13_re_750w:
   imagem: /assets/images/posts/bosch-gsb-13-re-750w.png
   links:
     amazon: ''
-    mercadolivre: https://meli.la/2LTeFi1
-    shopee: https://s.shopee.com.br/7AewIy49tp
+    mercadolivre: "https://meli.la/2LTeFi1"
+    shopee: "https://s.shopee.com.br/7AewIy49tp"
   especificacoes:
   - nome: Categoria
     valor: Furadeira de impacto com fio
@@ -1373,8 +1373,8 @@ makita_hp2050:
   imagem: /assets/images/posts/makita-hp2050.png
   links:
     amazon: ''
-    mercadolivre: https://meli.la/1hURhNg
-    shopee: https://s.shopee.com.br/9KjVyFSJj4
+    mercadolivre: "https://meli.la/1hURhNg"
+    shopee: "https://s.shopee.com.br/9KjVyFSJj4"
   especificacoes:
   - nome: Categoria
     valor: Furadeira de impacto elétrica com fio
@@ -1430,8 +1430,8 @@ bosch_gbh_2_21:
   imagem: /assets/images/posts/bosch-gbh-2-21.png
   links:
     amazon: ''
-    mercadolivre: https://meli.la/2vGMw68
-    shopee: https://s.shopee.com.br/6VPFW8ACWV
+    mercadolivre: "https://meli.la/2vGMw68"
+    shopee: "https://s.shopee.com.br/6VPFW8ACWV"
   especificacoes:
   - nome: Categoria
     valor: Martelete perfurador SDS-Plus com fio
@@ -1473,8 +1473,8 @@ wap_wf_12k4_2:
   imagem: /assets/images/posts/wap-bpfi-12k4-wf-12k4-2.png
   links:
     amazon: ''
-    mercadolivre: https://meli.la/1AyjNfQ
-    shopee: https://s.shopee.com.br/AKby5TxDIM
+    mercadolivre: "https://meli.la/1AyjNfQ"
+    shopee: "https://s.shopee.com.br/AKby5TxDIM"
   especificacoes:
   - nome: Tensão e bateria
     valor: 12 V, 1,5 Ah
