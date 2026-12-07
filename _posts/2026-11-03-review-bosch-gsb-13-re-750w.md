@@ -36,11 +36,13 @@ A **Bosch GSB 13 RE Professional 750 W** é uma furadeira de impacto com fio con
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -148,7 +150,9 @@ Sim. Basta colocar a chave seletora superior na posição sem impacto (símbolo 
 
 São ferramentas complementares. A **GSB 13 RE** é mais leve, mais barata e mais versátil para furos ocasionais em parede, madeira e metal; já um **martelete SDS-Plus** (como o Bosch GBH 2-21) é muito mais rápido e durável para furos repetitivos em concreto armado.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Bosch GSB 13 RE 750 W vale muito a pena** para quem precisa de uma furadeira de impacto com fio leve, confiável e versátil para manutenção residencial, instalações e trabalhos em madeira, metal e alvenaria leve. A combinação de **750 W**, **mandril de 13 mm**, velocidade variável e peso de apenas **1,7 kg** entrega excelente custo-benefício sem depender de baterias.
 
