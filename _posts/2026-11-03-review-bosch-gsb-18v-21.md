@@ -36,11 +36,12 @@ A **Bosch GSB 18V-21 Professional** é uma furadeira e parafusadeira de impacto 
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -150,7 +151,9 @@ Depende do código comercial do anúncio. A Bosch vende tanto a versão avulsa (
 
 Não. A **GSB 18V-50** é uma evolução mais moderna com **motor brushless**, **mandril metálico de 13 mm**, corpo mais leve (1,1 kg sem bateria) e torque de 50 Nm rígido / 28 Nm flexível.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Bosch GSB 18V-21** é uma furadeira e parafusadeira de impacto sólida para montagem de móveis, instalações e furos ocasionais em alvenaria, especialmente para quem já possui baterias da plataforma **Bosch Professional 18V** e encontra uma boa oferta com garantia no Brasil. Nossa nota editorial é **8,7/10**.
 
