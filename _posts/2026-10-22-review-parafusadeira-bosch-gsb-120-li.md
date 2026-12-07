@@ -41,11 +41,12 @@ A **Bosch GSB 120-LI** é uma furadeira e parafusadeira de impacto da linha Prof
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 Se ainda está decidindo qual tipo de ferramenta atende ao seu trabalho, consulte também nosso [guia para escolher a melhor furadeira]({{ '/guias/qual-a-melhor-furadeira/' | relative_url }}), onde explicamos quando vale pagar pela função impacto e quando um modelo sem impacto já resolve.
 
@@ -116,7 +117,9 @@ Ela é compatível com as baterias removíveis de íons de lítio da plataforma 
 
 Se esta for sua primeira ferramenta Bosch 12V, vale optar pelo kit com carregador e uma ou duas baterias, que costuma ter melhor custo-benefício. Caso você já possua baterias e carregador da plataforma Bosch Professional 12V, a versão avulsa (corpo sem bateria) permite economizar.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **Bosch GSB 120-LI** é uma escolha equilibrada para quem deseja uma furadeira e parafusadeira compacta de 12V com função impacto para pequenos furos em alvenaria. A combinação de torque rígido de 30 Nm, duas velocidades mecânicas e bateria removível resolve com folga montagens, reparos e instalações leves. Seus limites naturais são o mandril de 10 mm, a capacidade de até 8 mm em concreto e a proposta voltada a serviços leves a intermediários. A nota **8,7/10** reflete o bom custo-benefício dentro da categoria 12V com impacto.
 
