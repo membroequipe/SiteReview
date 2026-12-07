@@ -37,11 +37,12 @@ A **DeWalt DCD716D2-BR** é a variante brasileira em kit de uma furadeira e para
 
 {% include resumo-avaliacao.html %}
 
+{% include produto-card.html %}
+
 <div id="ficha-tecnica" class="specs-table-wrapper">
   {% include ficha-tecnica.html %}
 </div>
 
-{% include produto-card.html %}
 
 ## Construção e Ergonomia
 
@@ -155,7 +156,9 @@ Não é indicada para perfuração frequente em concreto estrutural armado. Seu 
 
 A DeWalt Brasil oferece **garantia limitada de 3 anos**, **1 ano de manutenção gratuita** e **90 dias de satisfação garantida**, válidos mediante nota fiscal conforme os termos oficiais da fabricante.
 
-## Veredito Final e Recomendação de Compra
+{% include produto-card.html %}
+
+## Recomendação de Compra
 
 A **DeWalt DCD716D2-BR** vale a pena para quem procura uma furadeira e parafusadeira de impacto **12V MAX** compacta, ergonômica e já pronta para o trabalho em um kit completo com duas baterias, carregador bivolt e maleta. A combinação de duas velocidades mecânicas, 15 ajustes de embreagem, freio elétrico e função impacto atende com folga montagem de móveis, instalações e manutenção residencial ou profissional leve.
 
