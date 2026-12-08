@@ -1839,7 +1839,7 @@ makita_hp333dsaj:
     valor: 'HP333D CXT 12V: 34 Nm, 20 níveis de torque, duas velocidades e impacto mecânico. Conferir se o anúncio corresponde
       à HP333DZ ou HP333DWYX3.'
 dewalt_dcd700d2_br:
-  nome: DeWalt DCD700 12V MAX (código de kit DCD700D2-BR não confirmado)
+  nome: DeWalt DCD700 12V MAX (cód. kit DCD700D2-BR c/ 2 baterias)
   descricao: 'A DeWalt DCD700 é compacta, 12V MAX e indicada para parafusamentos e perfurações sem impacto. O código de kit DCD700D2-BR não foi confirmado; verifique modelo, baterias e carregador na oferta.'
   imagem: /assets/images/posts/dewalt-dcd700d2-br.png
   links:
@@ -2170,7 +2170,7 @@ dewalt_dcf887:
   links:
     amazon: ''
     mercadolivre: https://meli.la/2dM6pM7
-    shopee: ''
+    shopee: "https://s.shopee.com.br/4VexiNRVa0"
   especificacoes:
   - nome: Modelo
     valor: DeWalt DCF887
